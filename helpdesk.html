@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help Desk - UNEB UACE 2026 Candidate Support Portal</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+  <h1>UNEB UACE 2026 Candidate Support Portal</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="timetable.html">Timetable</a>
+    <a href="helpdesk.html">Help Desk</a>
+    <a href="malpractice.html">Report Malpractice</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Help Desk Enquiry</h2>
+
+  <form method="get">
+    <p>
+      <label>Full name: <input type="text" name="fullname" required></label>
+    </p>
+    <p>
+      <label>Email: <input type="email" name="email" required></label>
+    </p>
+    <p>
+      <label>Telephone: <input type="tel" name="phone"></label>
+    </p>
+    <p>
+      <!-- Pattern U[0-9]{4}/[0-9]{3}: the letter U, then 4 digits (centre number), a slash, then 3 digits (candidate number). Example: U0123/045 -->
+      <label>UACE index number: <input type="text" name="index" pattern="U[0-9]{4}/[0-9]{3}" title="Format: U0123/045" required></label>
+    </p>
+    <p>
+      <label>District:
+        <select name="district" required>
+          <option value="">-- Select district --</option>
+          <option>Gulu</option>
+          <option>Kampala</option>
+          <option>Karamoja</option>
+          <option>Napak</option>
+          <option>Nakasongola</option>
+        </select>
+      </label>
+    </p>
+    <p>
+      I am a:
+      <label><input type="radio" name="type" value="Candidate" required> Candidate</label>
+      <label><input type="radio" name="type" value="Parent" required> Parent</label>
+      <label><input type="radio" name="type" value="School" required> School</label>
+    </p>
+    <p>
+      Topic:
+      <label><input type="checkbox" name="topic" value="Paper dates"> Paper dates</label>
+      <label><input type="checkbox" name="topic" value="Items allowed"> Items allowed</label>
+      <label><input type="checkbox" name="topic" value="Malpractice"> Malpractice</label>
+    </p>
+    <p>
+      <label>Message:<br>
+        <textarea name="message" rows="4" cols="40" required></textarea>
+      </label>
+    </p>
+    <button type="submit">Submit</button>
+  </form>
+
+  <p>
+    <button type="button" onclick="window.open('https://uneb.ac.ug', '_blank')">UNEB SITE</button>
+  </p>
+</main>
+
+</body>
+</html>
